@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "configVersion": 47,
+  "issuedAt": 1797696920,
+  "expiresAt": 1805472920,
+  "enabled": true,
+  "killMessage": "",
+  "minVersionCode": 68,
+  "disabledVersionCodes": [
+    67
+  ],
+  "forceMessage": "当前版本已停止支持，请更新到最新版本后继续使用。",
+  "downloadUrl": "",
+  "latest": {
+    "versionCode": 68,
+    "versionName": "0.16.34",
+    "apkUrl": "https://github.com/wuliao0705/wuliao/releases/download/yingzhou-0.16.34/yingzhou.apk",
+    "sha256": "",
+    "notes": "0.16.33已关停强制更新0.16.34",
+    "force": true
+  },
+  "checksum": "6dd329a4c381ad045ee278f58b8dcfa407dda6d687ec0fda919808f1fdeaf444"
+}

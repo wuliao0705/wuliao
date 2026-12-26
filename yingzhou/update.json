@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 50,
-  "issuedAt": 1797782954,
-  "expiresAt": 1805558954,
+  "configVersion": 56,
+  "issuedAt": 1798281277,
+  "expiresAt": 1806057277,
   "enabled": true,
   "killMessage": "",
   "minVersionCode": 68,
@@ -12,12 +12,12 @@
   "forceMessage": "",
   "downloadUrl": "",
   "latest": {
-    "versionCode": 70,
-    "versionName": "0.16.36",
-    "apkUrl": "https://github.com/wuliao0705/wuliao/releases/download/yingzhou-0.16.36/yingzhou.apk",
-    "sha256": "",
-    "notes": "三内核真进包+直播收起+学习落地一批",
+    "versionCode": 77,
+    "versionName": "0.16.43",
+    "apkUrl": "https://github.com/wuliao0705/wuliao/releases/download/yingzhou-0.16.43/yingzhou.apk",
+    "sha256": "bc2e861303525bb9f2179d70f572eb47baf9d1f92364c7909e7596868a35bee6",
+    "notes": "0.16.43：播放选择界面、液态玻璃、播放内核行内展开、IJK恢复、设置四区块、内置主题、阅读直播音乐导入源大改造、Guard兼容",
     "force": false
   },
-  "checksum": "c8553aabc4a69967daf0c866dd89f72ce88b166e1ebbd6679840a4e1cd5740e4"
+  "checksum": "bec1617eb6e67c1a838611706b379733795d4d925ea5a3646f621e1ddb67322b"
 }

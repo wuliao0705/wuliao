@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 58,
-  "issuedAt": 1798350011,
-  "expiresAt": 1806126011,
+  "configVersion": 59,
+  "issuedAt": 1798372900,
+  "expiresAt": 1806148900,
   "enabled": true,
   "killMessage": "",
   "minVersionCode": 68,
@@ -12,12 +12,12 @@
   "forceMessage": "",
   "downloadUrl": "",
   "latest": {
-    "versionCode": 79,
-    "versionName": "0.16.45",
-    "apkUrl": "https://github.com/wuliao0705/wuliao/releases/download/yingzhou-0.16.45/yingzhou.apk",
-    "sha256": "63a7bda57ff07680846c8da2dd9689e563d016ead476711e5dde2b0c2175f777",
-    "notes": "映舟 0.16.45：修复回退。底栏设置无插件中心入口，有海阔。",
+    "versionCode": 80,
+    "versionName": "0.16.46",
+    "apkUrl": "https://github.com/wuliao0705/wuliao/releases/download/yingzhou-0.16.46/yingzhou.apk",
+    "sha256": "79136157f1758c1f75721178303d44d7a233ada311b6d0c033e58164ade12489",
+    "notes": "yingzhou 0.16.46 NavTabs seven keys, assembleRelease verified.",
     "force": false
   },
-  "checksum": "ba3921097ac25a595dfb26bd03c80cb498b5bfc498610ae3a1e0feba910aeb92"
+  "checksum": "f12bf36911591507e957c5f20893fa37240116e36a10ee3f01ac99e2b34a06af"
 }

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 57,
-  "issuedAt": 1798329635,
-  "expiresAt": 1806105635,
+  "configVersion": 58,
+  "issuedAt": 1798350011,
+  "expiresAt": 1806126011,
   "enabled": true,
   "killMessage": "",
   "minVersionCode": 68,
@@ -12,12 +12,12 @@
   "forceMessage": "",
   "downloadUrl": "",
   "latest": {
-    "versionCode": 78,
-    "versionName": "0.16.44",
-    "apkUrl": "https://github.com/wuliao0705/wuliao/releases/download/yingzhou-0.16.44/yingzhou.apk",
-    "sha256": "054723702f859b4a9f247e4e50107578417ebe1d3e6a88259a157dd75f806f0b",
-    "notes": "0.16.44：海阔区块口令分类播放、接口TLS导入取消、IJK/MPV崩溃隔离、搜索详情播放、阅读壁纸、直播音乐徽章、底栏启用排序、更新权限续装",
+    "versionCode": 79,
+    "versionName": "0.16.45",
+    "apkUrl": "https://github.com/wuliao0705/wuliao/releases/download/yingzhou-0.16.45/yingzhou.apk",
+    "sha256": "63a7bda57ff07680846c8da2dd9689e563d016ead476711e5dde2b0c2175f777",
+    "notes": "映舟 0.16.45：修复回退。底栏设置无插件中心入口，有海阔。",
     "force": false
   },
-  "checksum": "37bcbdf6ff33beed9828db877b6e5fd1d9f9e61bf29e77b289cae7913348e59f"
+  "checksum": "ba3921097ac25a595dfb26bd03c80cb498b5bfc498610ae3a1e0feba910aeb92"
 }
